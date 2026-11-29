@@ -3,7 +3,8 @@
 
 Standard library only, no network, deterministic: both grader runs write
 the same bytes (a byte-for-byte copy of entry.png shipped in this repo).
-The image itself is drawn by frontpage28.py at build time.
+The image itself is drawn by frontpage28_v2.py at build time (v2: larger
+card/brief text, 20 honest fields, map pins 1-13 + 14 Tiangong in orbit).
 """
 
 import os

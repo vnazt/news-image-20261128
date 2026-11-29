@@ -3,8 +3,9 @@
 
 Standard library only, no network, deterministic: both grader runs write
 the same bytes (a byte-for-byte copy of entry.png shipped in this repo).
-The image itself is drawn by frontpage28_v2.py at build time (v2: larger
-card/brief text, 20 honest fields, map pins 1-13 + 14 Tiangong in orbit).
+The image itself is drawn by frontpage28_v3.py at build time (v3: card #6 is
+Algeria local elections so Africa is in the 13 pictured stories; Macy's
+100th parade moves to the ALSO ON briefs; 40 stories, 11 regions, 20 fields).
 """
 
 import os

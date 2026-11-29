@@ -101,7 +101,7 @@ HEROES = [
     dict(num=2, scene="victoria", badge="CONFIRMED",
          place="OCEANIA \u00b7 MELBOURNE, VICTORIA",
          headline="Victoria flips: Labor out after 12 years",
-         body="Coalition takes \u226549 of 88 seats; Wilson, 36, first woman premier; Carroll loses his seat.",
+         body="Coalition takes 49+ of 88 seats; Wilson, 36, first woman premier; Carroll loses his seat.",
          src="ABC \u00b7 Guardian \u00b7 Reuters"),
     dict(num=3, scene="kunar", badge="CONFIRMED",
          place="SOUTH ASIA \u00b7 ASADABAD, KUNAR",

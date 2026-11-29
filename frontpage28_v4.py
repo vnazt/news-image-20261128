@@ -92,7 +92,7 @@ HEROB = [
          headline="School blast in Kunar kills 10 children",
          body="10 dead, 110 hurt, mostly children. Cause disputed: depot blamed; TTP link alleged.",
          why="The day's deadliest incident for children; cause still contested.",
-         src="\u224805:30 UTC \u00b7 AP \u00b7 Reuters \u00b7 UNICEF"),
+         src="about 05:30 UTC \u00b7 AP \u00b7 Reuters \u00b7 UNICEF"),
 ]
 
 # Map legend: pin no. -> place (pins 1-13 from v3; 14 = Tiangong, in orbit).

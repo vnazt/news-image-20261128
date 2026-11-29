@@ -107,19 +107,19 @@ HEROES = [
          place="SOUTH ASIA \u00b7 ASADABAD, KUNAR",
          headline="School blast in Kunar kills 10 children",
          body="10 dead, 110 hurt, mostly children. Cause disputed: depot blamed; TTP link alleged.",
-         src="\u224805:30 UTC \u00b7 AP \u00b7 Reuters \u00b7 UNICEF"),
+         src="about 05:30 UTC \u00b7 AP \u00b7 Reuters \u00b7 UNICEF"),
 ]
 
 CARDS = [
     dict(num=4, scene="drones", badge="CLAIM",
          place="RUSSIA / UKRAINE",
          headline="Russia claims record 1,246 drones downed",
-         body="Claim unverified; Kyiv hit, \u226510 civilians killed.",
+         body="Claim unverified; Kyiv hit, 10+ civilians killed.",
          src="Overnight \u00b7 AP \u00b7 Reuters"),
     dict(num=5, scene="myanmar", badge="CONFIRMED",
          place="SE ASIA \u00b7 MOE BYE & MRAUK-U",
          headline="Myanmar jets bomb wedding, market",
-         body="\u224821 killed at a wedding, incl. 5 children; 9 at market.",
+         body="About 21 killed at a wedding, incl. 5 children; 9 at market.",
          src="Sat \u00b7 AFP \u00b7 BBC"),
     dict(num=6, scene="algeria", badge="OFFICIAL",
          place="AFRICA \u00b7 ALGIERS, ALGERIA",
@@ -159,7 +159,7 @@ CARDS = [
     dict(num=13, scene="crete", badge="CONFIRMED",
          place="EUROPE \u00b7 CRETE, GREECE",
          headline="1,000 migrants reach Crete in a day",
-         body="\u22481,000 rescued in 12+ operations; 2 bodies on Gavdos.",
+         body="About 1,000 rescued in 12+ operations; 2 bodies on Gavdos.",
          src="Sat \u00b7 Reuters \u00b7 AP"),
 ]
 
